@@ -1,6 +1,12 @@
 # TIA Structure Builder - release history
 
-Only the newest version is kept under Releases (that is what the app updates to). All 107 releases from v6.0 to date are listed below, newest first.
+Only the newest version is kept under Releases (that is what the app updates to). All 108 releases from v6.0 to date are listed below, newest first.
+
+## v10.7.8
+
+- About page redesigned: hero with the Check for updates button, four numbers, and four tabs (Capabilities, What's new, Architecture, System and licence). One spacing scale, red feature icons on neutral tiles, no scroll bar on a 1366x768 screen, light and dark themes.
+- Dark theme: the logo's inner mark was near-black and disappeared on a dark card; it now draws in the theme text colour.
+- After a build, the add-on ticks and the HMI card tick are cleared, and an HMI-only build returns to the Home page, as a full build already did.
 
 ## v10.7.7
 
