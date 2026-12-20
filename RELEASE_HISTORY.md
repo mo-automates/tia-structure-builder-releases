@@ -3806,3 +3806,23 @@ cause is named.
 - Watch tables are written by importing the whole table as SimaticML, because the rows cannot be created
   one by one over Openness. TIA also refuses a comment on a row, so the rows carry the address and the
   trigger only; what each one is stays in `db_plc_status`, where every member is commented.
+
+## v5.1
+
+- Time saved estimate on the Home card.
+
+## v4.0
+
+- Clean window, status in sidebar.
+
+## v3.12
+
+- Last build before Cancel and Undo.
+
+## v3.6
+
+- New dialogs and Found in PLC.
+
+## v3.2
+
+- First redesign (light and dark, motion).
