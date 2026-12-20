@@ -1,6 +1,12 @@
 # TIA Structure Builder - release history
 
-Only the newest version is kept under Releases (that is what the app updates to). All 108 releases from v6.0 to date are listed below, newest first.
+Only the newest version is kept under Releases (that is what the app updates to). All 109 releases from v6.0 to date are listed below, newest first.
+
+## v10.7.9
+
+- About page tuned: larger text and icons so the boxes are filled, the tabs card now uses all the spare window height (no empty band under the page), and the copyright and trademark lines sit in a small centred footer at the bottom.
+- About page: a github.com/mo-automates button (GitHub logo) next to Check for updates.
+- About page: the What's new tab and the release lineage now describe this release instead of v10.7.5 to v10.7.7.
 
 ## v10.7.8
 
