@@ -15,4 +15,8 @@ Go to **[Releases](https://github.com/mo-automates/tia-structure-builder-release
 
 ## Automatic Updates
 
-Whenever you launch the app with an internet connection, it checks this repository's latest release automatically and prompts you to **Update & Restart** when a newer version is available. You can also check manually under **About → Check for updates**.
+Whenever you launch the app with an internet connection, it checks this repository's latest release automatically and prompts you to **Update & Restart** when a newer version is available. You can also check manually under **About â†’ Check for updates**.
+
+## Release history
+
+Only the newest version is kept under Releases. What changed in every version is in [RELEASE_HISTORY.md](RELEASE_HISTORY.md).
