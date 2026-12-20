@@ -78,3 +78,4 @@ Secured (Nuitka) release of the 10.6 trials b to d.
 - Top menus regrouped into sub menus in plain words; a greyed item says what it waits for.
 - Fixed: menu items that take an argument (Find the HMI, Sample files) did nothing.
 - About: two balanced columns filling the page, What's new lists this version only.
+- **v10.7.6** (2026-12-20) - Remote PLC row hidden without remote PLCs, HMI alarms/tags regrouped, V18/V19 faceplate library guard, and Ed25519-signed latest.json.
