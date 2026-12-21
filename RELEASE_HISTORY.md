@@ -1,6 +1,13 @@
 # TIA Structure Builder - release history
 
-Only the newest version is kept under Releases (that is what the app updates to). All 110 releases from v6.0 to date are listed below, newest first.
+Only the newest version is kept under Releases (that is what the app updates to). All 111 releases from v6.0 to date are listed below, newest first.
+
+## v10.7.11
+
+- Fixed the PLC hardware page of a redundant (R/H) station. On a CPU 1517H-3 PN the REDUNDANT LED reads 0 even in RUN-Redundant, so the backup CPU showed orange, RUN-REDUNDANT stayed grey and the changeover was always refused. The system now also counts as redundant when a primary is known, both CPUs are steadily in RUN and both MAINT LEDs are off. The LED check stays as a second way in. An open PROFINET ring lights MAINT, so the system then reads "not redundant" on purpose.
+- Fixed the Ethernet port lamps of an R/H station. All 3 ports of both CPUs showed green with only 1 cable plugged, because the LED of a port is not a LINK LED. The CPU ports are now read like the ports of the IO devices (record 16#802A: a partner detected on the port), one port per job.
+- A CPU that is not R/H keeps its previous port read.
+- Please regenerate and download the diagnostics block of an existing R/H project to get both fixes.
 
 ## v10.7.10
 
