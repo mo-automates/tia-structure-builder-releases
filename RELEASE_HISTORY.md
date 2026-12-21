@@ -1,6 +1,12 @@
 # TIA Structure Builder - release history
 
-Only the newest version is kept under Releases (that is what the app updates to). All 109 releases from v6.0 to date are listed below, newest first.
+Only the newest version is kept under Releases (that is what the app updates to). All 110 releases from v6.0 to date are listed below, newest first.
+
+## v10.7.10
+
+- Fixed the Check for updates button on the About page. In v10.7.8 and v10.7.9 it called a function that does not exist and showed "Unexpected error ... has no attribute 'check_for_updates'", and the button stayed disabled. It now runs the real update check.
+- The button is also given back if the update setup dialog is cancelled, so it can no longer stay disabled.
+- A new test makes sure the About page only calls update functions that exist.
 
 ## v10.7.9
 
