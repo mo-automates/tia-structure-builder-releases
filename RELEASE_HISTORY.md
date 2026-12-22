@@ -1,6 +1,15 @@
 # TIA Structure Builder - release history
 
-Only the newest version is kept under Releases (that is what the app updates to). All 111 releases from v6.0 to date are listed below, newest first.
+Only the newest version is kept under Releases (that is what the app updates to). All 112 releases from v6.0 to date are listed below, newest first.
+
+## v10.7.12
+
+- New "Plant reset" tick on an existing project. It writes FC reset over every device of the PLC, the ones from remote PLCs included, and calls it in the main OB. Build it once all the remote PLCs and your own blocks are in. Lines added by hand inside reset are lost when it is written again.
+- Before reset is written, db_sequence.hmiReset is checked. A missing sequence block, db_sequence or hmiReset is added first; an existing sequence keeps its networks. This fixes: Tag "db_sequence".hmiReset not defined.
+- Adding or updating a remote PLC no longer rewrites reset and no longer asks to rewrite the alarms. Use Plant reset and Alarms + Events afterwards.
+- Adding or updating a remote PLC now calls the equipment blocks (motors, valves, switches, instruments ...) in the main OB when nothing calls them yet. Without the call the remote devices did not run on a main PLC that had no equipment of its own.
+- New "Check main OB" button: adds the calls of equipment blocks that nothing calls yet and puts the output override back as the last network. Your networks and the calls already there are not changed.
+- Remote PLC builds use the 1 Hz bit the PLC already has, also when its tag is not called Clock_1Hz. A 1 Hz block is still made only for a CPU without clock memory.
 
 ## v10.7.11
 
