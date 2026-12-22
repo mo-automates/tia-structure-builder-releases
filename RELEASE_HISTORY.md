@@ -1,6 +1,12 @@
 # TIA Structure Builder - release history
 
-Only the newest version is kept under Releases (that is what the app updates to). All 113 releases from v6.0 to date are listed below, newest first.
+Only the newest version is kept under Releases (that is what the app updates to). All 114 releases from v6.0 to date are listed below, newest first.
+
+## v10.7.14
+
+- Fixed: a remote build on a classic S7-1200 with clock memory on stopped with 'An attempt was made to create an object that already exists'. TIA's own Clock_1Hz is now recognised and used, and no 1 Hz block is made.
+- secondClock and clockMemory that are already in another tag table are used, not created again.
+- Fixed: the rows of the notification list (the bell) had white text on a light background and could not be read.
 
 ## v10.7.13
 
