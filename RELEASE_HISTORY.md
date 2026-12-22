@@ -1,6 +1,12 @@
 # TIA Structure Builder - release history
 
-Only the newest version is kept under Releases (that is what the app updates to). All 112 releases from v6.0 to date are listed below, newest first.
+Only the newest version is kept under Releases (that is what the app updates to). All 113 releases from v6.0 to date are listed below, newest first.
+
+## v10.7.13
+
+- Fixed: when TIA would not let the main OB be read, its calls were taken as missing and could be added a second time. Now no call is added and the log says so. In v10.7.12 this affected Remote PLCs and Check main OB.
+- Remote PLC builds add the equipment calls after the communication instance blocks, so the main OB compiles and can be read.
+- A remote PLC without a tags list now asks before building: the main PLC gets the link only, no devices, blocks or calls.
 
 ## v10.7.12
 
