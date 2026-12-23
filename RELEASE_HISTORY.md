@@ -1,6 +1,12 @@
 # TIA Structure Builder - release history
 
-Only the newest version is kept under Releases (that is what the app updates to). All 114 releases from v6.0 to date are listed below, newest first.
+Only the newest version is kept under Releases (that is what the app updates to). All 115 releases from v6.0 to date are listed below, newest first.
+
+## v10.7.15
+
+- New rule: a VFD with a speed reference (AO) but no speed feedback (AI) now gets its scaling block too, with its aoCMD tag on the IN pin. The % on the HMI and the Modbus speed register show the requested speed instead of always 0. No AI tag or address is made.
+- The network comment and the check before the build say that this % is the requested speed, not a measured one.
+- VFDs with AI and AO, and FCV valves, are built as before.
 
 ## v10.7.14
 
