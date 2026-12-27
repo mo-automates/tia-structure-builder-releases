@@ -1,6 +1,16 @@
 # TIA Structure Builder - release history
 
-Only the newest version is kept under Releases (that is what the app updates to). All 115 releases from v6.0 to date are listed below, newest first.
+Only the newest version is kept under Releases (that is what the app updates to). All 116 releases from v6.0 to date are listed below, newest first.
+
+## v10.8.0
+
+- New: SCADA. "Add SCADA PC" in the hardware window creates a SIMATIC PC station with WinCC Unified PC RT and its network card, named <project>_scada_system and <project>_scada_eth, on the PROFINET subnet.
+- The SCADA gets the same pages, faceplates, tags, alarms and login as an HMI, at 1920 x 1080. The PLC is built first; then the builder waits until you have drawn the connection from the PC station to the CPU in TIA Portal.
+- A project with an HMI and a SCADA gets both, the HMI first. In an existing project with a connected HMI and a SCADA that is not connected yet, the builder asks which one to build.
+- The soda ash page is centred on a large screen. Pages on 1366 x 768 panels are unchanged.
+- The wiring decides the valve type: a command without feedbacks is a solenoid (SOL), openedFB and closedFB make it a MOV, with one or two outputs. A type that differs in the list is corrected with a warning.
+- A valve with only one of the two feedbacks is reported as a wrong entry when the tags list is read, before anything is built. The FAT page and Integrate remotes now show such errors at once too.
+- TIA Portal does not let the builder rename the runtime: it stays HMI_RT_1 until you type a name.
 
 ## v10.7.15
 
