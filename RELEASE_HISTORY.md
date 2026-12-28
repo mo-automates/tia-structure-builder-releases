@@ -1,6 +1,18 @@
 # TIA Structure Builder - release history
 
-Only the newest version is kept under Releases (that is what the app updates to). All 116 releases from v6.0 to date are listed below, newest first.
+Only the newest version is kept under Releases (that is what the app updates to). All 117 releases from v6.0 to date are listed below, newest first.
+
+## v10.8.1
+
+- Fixed: "WinCC Unified PC RT not found in the TIA hardware catalog" when the SCADA runtime was picked with a firmware version.
+- New: Hardware only. Build the PLCs, cards, HMIs, SCADA and network without tags or wiring; the PLC program stays empty. Choose it in the hardware window or with "No tags - hardware only" in the Tags step.
+- New hardware window: the hardware list, the racks and the names and IP addresses each have a full-size tab. Every line shows its slots and a check against the TIA catalog, the firmware is chosen from a list, and lines can be moved up or down.
+- The mouse wheel scrolls the list and no longer changes a chooser under the pointer. Names and IP addresses you typed stay when the hardware changes.
+- ET 200SP lists are read without questions: digital, analog, communication and technology cards, 1510SP / 1512SP / 1514SP CPUs and SIPLUS articles. The station column of a hardware list ("PLC Slots 1-3", "Extended ET Slot 15") decides where a card is mounted.
+- ET 200SP stations are built with the right slots and their server module.
+- The catalog has the complete SCADA PC as one part: PC systems > SCADA PC (complete).
+- Every article is looked up in TIA Portal before the project is created, and all missing ones are named together.
+- BaseUnit colours (potential groups) are not read from the list: set them in TIA Portal.
 
 ## v10.8.0
 
