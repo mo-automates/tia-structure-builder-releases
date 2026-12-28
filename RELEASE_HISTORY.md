@@ -1,6 +1,18 @@
 # TIA Structure Builder - release history
 
-Only the newest version is kept under Releases (that is what the app updates to). All 119 releases from v6.0 to date are listed below, newest first.
+Only the newest version is kept under Releases (that is what the app updates to). All 120 releases from v6.0 to date are listed below, newest first.
+
+## v10.8.4
+
+- Fixed: the counters on Home could go back to 0 when several builder windows were open at once. They are now written by one window at a time, and the last good copy is kept.
+- Fixed: closing the builder while it was still checking for updates or reading from TIA could crash it or leave a hidden copy running.
+- Home: New project comes first, the page fits without scrolling and the counters are never cut. Both jobs show a small moving picture, and the boxes grow when the Activity list is hidden.
+- New Log sheet page: builds per day, search and filter, and the steps and messages of each build. The Excel export is still there.
+- The Activity list is on Home only and can be hidden, so the other pages have more room.
+- Check for updates is now at the foot of the left menu on every page. It shows whether you are up to date and turns red when a new version is ready.
+- New About page: one headline and six rows on every tab, with moving pictures, and GitHub in the header.
+- Clearer look: only the main action is red, scroll bars are easier to hold, and the status bar is less crowded.
+- Nothing changed in the PLC, HMI and hardware builds since v10.8.3.
 
 ## v10.8.3
 
