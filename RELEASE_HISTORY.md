@@ -1,6 +1,18 @@
 # TIA Structure Builder - release history
 
-Only the newest version is kept under Releases (that is what the app updates to). All 117 releases from v6.0 to date are listed below, newest first.
+Only the newest version is kept under Releases (that is what the app updates to). All 118 releases from v6.0 to date are listed below, newest first.
+
+## v10.8.2
+
+- A hardware line can be split inside its own station (for example rio_1), not only to the CPU rack.
+- Rack view: drag a card to any slot and its line splits by itself. Select several cards with Shift or Ctrl; Split / move is in the rack view and the hardware view too.
+- Fixed: a card added from the catalog did not turn up on the station it was added for. It now gets its own line, below the selected line and on the same station.
+- ET 200SP potential groups are set automatically on every card by Siemens' rules: the first 24 V card on a light BaseUnit, 10 A at most per group, separate groups for different supplies. "Light / dark" changes one by hand, "as on site" follows the BaseUnit column of your list.
+- Check before a download: the setting must match the BaseUnit that is fitted, or the station goes to STOP. The new BaseUnit PDF lists every slot with its BaseUnit, order number, reason and what differs on site.
+- The hardware window is never larger than the main window, and all tiles of a station have the same height.
+- Fixed: Change followed by Cancel altered the hardware plan, and opening the catalog again put all lines of one article on one station.
+- New About page: its cards open their page, contacts are copied by a click, and Copy diagnostics collects the version, TIA version, Windows and session for support.
+- The name and version at the bottom of the sidebar are removed, the menu icon lines up with the icons below it, and the photo in the top bar has its proper distance to the name.
 
 ## v10.8.1
 
