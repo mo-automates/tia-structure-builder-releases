@@ -1,6 +1,14 @@
 # TIA Structure Builder - release history
 
-Only the newest version is kept under Releases (that is what the app updates to). All 118 releases from v6.0 to date are listed below, newest first.
+Only the newest version is kept under Releases (that is what the app updates to). All 119 releases from v6.0 to date are listed below, newest first.
+
+## v10.8.3
+
+- About page: What's new, Architecture and System & license now have the same card design as Capabilities, instead of rows of text in half-empty boxes.
+- Every card has a short text, a few points and tags. A tall window shows more points, a small one fewer, so nothing is crowded or cut.
+- New strips under the cards: the latest releases, the six build steps, and what the PC needs.
+- Corrected texts: a build backs up the OBs and blocks an add-on may replace (not every DB), and a template can have a temporary copy that is removed when the app closes.
+- Nothing changed in the PLC, HMI and hardware builds since v10.8.2.
 
 ## v10.8.2
 
