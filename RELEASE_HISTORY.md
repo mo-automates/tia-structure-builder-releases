@@ -1,6 +1,56 @@
 # TIA Structure Builder - release history
 
-Only the newest version is kept under Releases (that is what the app updates to). All 120 releases from v6.0 to date are listed below, newest first.
+The app updates to the newest version under Releases; v10.8.4 is kept there as well until v11 is proven. All 121 releases from v6.0 to date are listed below, newest first.
+
+## v11.0.0
+
+A new look for the whole program, and new pages for your HMI. v10.8.4 stays available if you want to go back.
+
+**The program**
+- New design on every page: a light menu at the left that folds, a search ("What do you want to do?", Ctrl+K) that opens every function, and a quiet header.
+- New project and FAT are one way with clear steps: Start, Hardware, PLCs, I/O list, Add-ons, Review, Build, Done.
+- Existing project asks "What do you want to do?" and leads you there. You see what will be made or overwritten before anything is built.
+- The build page shows your real devices, where TIA is working, the percentage and in plain words what it does right now.
+- A remote PLC with a program of its own: you can choose another PLC or erase it and go on. A copy of its blocks is kept first.
+- New: SCADA License Estimator. It counts the tags from your lists or from an open project and writes a Word and PDF estimate.
+- System check tells you step by step what to do when something is missing.
+
+**In the PLC**
+- PLC tags stand in one table per station: plc_digital_inputs, et_1_digital_inputs and so on, spares included.
+- Free channels of a remote PLC are called spare, like in the main PLC.
+- After a build only Program blocks is open in the project tree.
+- Modbus: the PLC now tells whether the server is ready, a client reads, or a client has written.
+
+**On the HMI**
+- One calm look for every page, drawn like a real plant and enlarged as a whole on bigger screens. A button shows green when you press it.
+- New Trends page: up to 8 instruments, live or any time in the past, zoom, lowest, highest and average, save to a file, print.
+- Alarms and Events: kept for 1 year in a log. Buttons for Acknowledge, Acknowledge all, Active, History, Search time and Save (CSV file).
+- I/O racks: all cards have one size and stand together, a rail for each station.
+- Network page: one row for each station with its own cards, and a Modbus box.
+
+- Equipment page: it has the same top bar as the other pages. An HMI with your own pages and header stays as it is.
+
+**Corrected**
+- Remote PLC: when a program turns up during the build and you answer "Choose another PLC", you go back to the choice (before, the window stayed locked). Build now waits until you have answered.
+- The pop-up library did not open when the V18 and the V20 library stood in one folder (since v10.7): new projects got empty boxes in place of pumps and valves. Every TIA version has its own folder now, and empty boxes are filled by the next build.
+- Valves were cut off and switches had too much space: every faceplate has its real size now. Ones placed before are put right by the next build.
+- Building only one part of the HMI (Trends, Alarms, Login) keeps the tabs of the racks and remote PLCs and the RESET button on every page.
+- Adding equipment to a PLC with diagnostics updates the diagnostics as well. Before, the PLC did not compile after it.
+- When TIA cannot compile something, the program shows TIA's reasons.
+- The result says how many faceplates TIA really accepted.
+
+**Good to know**
+- A new panel needs three things from you in TIA Portal, once. The program tells you each one: draw the HMI connection, type the password of Encrypted transfer, and set both main databases under Runtime settings, Storage system (then build the pages again).
+- After the HMI pages are built, use Apply NotoSC font. Leave mouse and keyboard alone while it works.
+- Panels up to 12 inch show 2 units at the same time in the trends, bigger ones 4. That is Siemens' limit.
+- A Modbus client can still write outputs of the PLC, as before.
+- After you update a remote PLC, build its HMI pages again: the names of the free channels have changed.
+- After you add equipment to a PLC with diagnostics, build PLC I/O racks again: the channels have new names.
+
+**Not tested yet**
+- A real panel with a real PLC. The pages were tested in TIA Portal V20 and in the simulation on a PC.
+- The Print button of the Trends page, two units at the same time in the trends, and a USB stick in the panel.
+- S7-1200 and R/H with the new pages in TIA. They are covered by the program's own tests only.
 
 ## v10.8.4
 
